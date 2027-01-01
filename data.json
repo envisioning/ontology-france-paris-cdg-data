@@ -2398,7 +2398,7 @@
       "canonical_title": "Grid-Interactive Efficient Buildings",
       "canonical_summary": "Buildings actively manage energy use and storage for grid stability",
       "collection_label": null,
-      "metric1": 7,
+      "metric1": 8,
       "adjacent_neighbors": [
         {
           "tech_id": "tech:smart-retrofit-platforms-20f53faa-8004-4b7e-8950-15989efc646c",
@@ -4586,6 +4586,8 @@
         "caption": "Staff can get feasible options for aircraft, crew and passengers in seconds, and people still oversee the decision."
       },
       "description": [
+        "It works in real use, and it is the standard choice: 63% of global airlines surveyed.",
+        "No record yet: Cost, Rules, Barriers, Fiction, Dependencies.",
         "The recovery system takes in the state of flights, aircraft, crews and passengers after a disruption. Optimization algorithms and machine learning compare many possible plans, such as swapping aircraft or canceling one flight to protect others. Each plan must respect crew duty limits, maintenance windows and gate availability, and controllers approve one from a ranked list.",
         "Its job is to limit the knock-on effects of a disruption on the whole network. Manual recovery depends on experienced controllers working under time pressure, while the software can weigh far more options in the same window."
       ],
@@ -4640,6 +4642,8 @@
         "caption": "Cranes and driverless vehicles can work continuously, which cuts the time ships spend at berth."
       },
       "description": [
+        "It is fully proven, and early adopters use it: 4.8% of full container terminal facilities worldwide.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "A terminal operating system plans and directs each container move from the ship to a chosen slot in the stack. Automated cranes lift the boxes, and driverless vehicles carry them between quay and yard. Sensors, computer vision and machine learning help place containers, adjust the work and predict when equipment needs maintenance.",
         "Automated terminals are for moving more containers and cutting the time ships spend at berth. Unlike manual operations, the machines can work continuously without shift changes, and the software can assign berths ahead of a ship's arrival."
       ],
@@ -4726,6 +4730,8 @@
         "caption": "Stock can be checked near-continuously instead of in periodic batches, and misplaced items can be spotted."
       },
       "description": [
+        "It is fully proven, but commercial use is at an early stage.",
+        "No record yet: Cost, Rules, Barriers, Fiction, Dependencies.",
         "Each drone carries cameras, a radio tag reader and navigation sensors. A method called SLAM builds a map of the warehouse while tracking the drone's position on it. The drone flies along high shelving, reads what is stored there and passes the data to the warehouse management system.",
         "These drones are for cycle counting, the routine checking of stock against records. They allow near-continuous verification instead of periodic manual batches, and can also spot misplaced items or safety hazards."
       ],
@@ -4852,6 +4858,9 @@
         "caption": "Defense and government teams can detect an influence operation early, before its narrative becomes entrenched, and plan counter-messaging."
       },
       "description": [
+        "It works in realistic test conditions.",
+        "Too early: Cost, Rules.",
+        "No record yet: Adoption, Fiction, Dependencies.",
         "The software collects posts and articles from social networks, messaging apps, news outlets and forums. Network analysis finds accounts that post in step, and language processing traces how a narrative spreads. Machine learning models flag activity that looks inauthentic, which separates orchestrated campaigns from ordinary public discussion.",
         "Defense and government teams use these tools to spot an influence operation before its narrative takes hold, then plan counter-messaging. One approach, called prebunking, shows people a weakened form of a manipulation technique in advance so that they recognize it later."
       ],
@@ -4916,6 +4925,8 @@
         "caption": "Authorities can anticipate a bottleneck and test a fix virtually, before they change anything in the real world."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "Sensors, cameras, connected vehicles, mobile devices and transit systems feed the twin with readings on traffic and movement. Data fusion combines these streams into one continuously updated model of the network. Predictive algorithms and machine learning then forecast traffic patterns, find likely bottlenecks and model how an incident spreads from one road to others.",
         "Transport authorities use the model to try a new signal timing or road layout virtually and to plan responses to major events. Unlike traffic management that reacts after congestion forms, it lets operators act on a predicted problem."
       ],
@@ -5002,6 +5013,8 @@
         "caption": "People heading in similar directions share a ride, even where scattered trips would mean awkward transfers on fixed routes."
       },
       "description": [
+        "It works in real use, and it is the standard choice in the United States.",
+        "No record yet: Barriers, Fiction, Dependencies.",
         "A demand-responsive service takes trip requests, typically through a mobile app, and gives each rider a pickup time and a virtual stop. Routing software weighs requests, vehicle locations and traffic, then adjusts each vehicle's path as demand changes. People heading in similar directions share a vehicle.",
         "This kind of transit serves suburban, rural and off-peak travel, where scattered starting points and destinations would force awkward transfers between fixed routes."
       ],
@@ -5056,6 +5069,8 @@
         "caption": "AI reads LiDAR, radar, cameras and GPS to steer, though service today is limited to pilots and early deployments in places such as campuses and airports."
       },
       "description": [
+        "It works in real use, but use is still limited to pilots.",
+        "No record yet: Barriers, Dependencies.",
         "Each autonomous bus or shuttle senses its surroundings with LiDAR, radar and cameras, and uses GPS to locate itself. AI software reads these signals and steers the vehicle along its route. It can run in a dedicated bus corridor or share the road with other traffic.",
         "The aim is to run service without a driver in each vehicle. That makes smaller shuttles, more frequent trips and longer operating hours easier to offer. Mixed traffic is the hard case, because the software must cope with road users who behave unpredictably."
       ],
@@ -5132,6 +5147,8 @@
         "caption": "Cities piloting these systems report shorter dwell times and less illegal parking."
       },
       "description": [
+        "It works in real use, but use is still limited to pilots.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "Cameras, sensors and vehicle location data show which stretches of curb are occupied. Computer vision detects and classifies vehicles, while machine learning predicts demand. The platform then sets the use or price of each space, takes reservations through mobile apps and alerts enforcement officers to violations.",
         "The aim is to reduce double parking, blocked bike lanes and other conflicts at the roadside. Painted zones and fixed signs keep the same rules, whereas a digital curb can favor loading, passenger pickup or vehicle charging at different times."
       ],
@@ -5198,6 +5215,8 @@
         "caption": "New routes, buildings and emergency protocols can be tried in the model without disrupting the streets."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "The city's twin takes in data from connected sensors, traffic cameras, utilities, weather stations and digital maps. Software processes these layers continuously, so changes on the streets show up in the model. Planners use it to spot patterns, test ideas and predict what follows.",
         "City officials can try a new transport route, an emergency plan or a building project in the model before changing anything on the ground. It also gives separate departments a shared picture and supports study of long-term environmental effects."
       ],
@@ -5304,6 +5323,9 @@
         "caption": "Early deployments show 15-30% energy reductions and improved occupant comfort."
       },
       "description": [
+        "A proof of concept works in the lab.",
+        "Too early: Cost, Rules, Adoption.",
+        "No record yet: Barriers, Fiction, Dependencies.",
         "Wireless sensors in a retrofit kit measure temperature, occupancy and air quality. Computers on site and cloud software analyze the readings. Actuators on the heating, ventilation and lighting systems then change setpoints, match ventilation to demand and adjust equipment schedules.",
         "The kits are for cutting energy use and improving comfort in buildings that would be costly or wasteful to replace. They rely on standard, pre-tested control methods instead of custom engineering for each site. Better control changes how old equipment runs, but leaves the equipment itself in place."
       ],
@@ -5370,6 +5392,8 @@
         "caption": "Food has less distance to travel and building greywater can help feed the plants, though high initial costs still slow adoption."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Barriers, Dependencies.",
         "Hydroponic and aeroponic systems in building-integrated agriculture deliver water and nutrients to plant roots without soil. Sensors and tailored lighting control growing conditions. When linked to the building, the farm can use its waste heat, harvested rainwater and greywater.",
         "The aim is to grow crops such as leafy greens and herbs inside cities, with shorter transport and less water than conventional farming. Its limit is energy, since indoor vertical farming needs much of it to replace natural growing conditions."
       ],
@@ -5486,6 +5510,8 @@
         "caption": "Storage and flexible demand can absorb swings in renewable output and help keep the city grid balanced."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "Sensors and smart meters across the grid send readings to an AI system that analyzes them in real time. Machine learning models forecast demand and use weather data to predict solar and wind output. The system then directs energy flows and sets when storage charges or discharges.",
         "Such a grid is meant to stay stable while solar and wind output swings. Instead of treating each resource separately, it coordinates storage and flexible demand to absorb surges and cover shortfalls."
       ],
@@ -5552,6 +5578,8 @@
         "caption": "Air or steam passed through the insulated stack picks up stored heat for industry, reducing reliance on fossil fuels."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Cost, Fiction, Dependencies.",
         "Electricity, typically from wind or solar power, heats an insulated stack of refractory ceramic bricks, which hold the energy as heat. When a factory needs it, air or steam passes through the brick matrix, picks up the stored heat and carries it to the process.",
         "The battery lets variable renewable power supply continuous heat to industries such as cement, steel, food and chemicals. It stands in for fossil fuel burners where a process is hard to run directly on electricity."
       ],
@@ -5648,6 +5676,8 @@
         "caption": "Running these jobs in parallel can shorten the time on the ground, though parts such as automated cargo handling are still experimental."
       },
       "description": [
+        "A full prototype has been shown to work, and use is still limited to pilots.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "Mobile robots and driverless tractors move bags and cargo around the aircraft, robotic arms handle loads, and drones inspect the airframe. Computer vision and machine learning let these machines recognize what is around them and carry out each task consistently.",
         "The aim is a shorter stop on the ground, with cleaning, loading and inspection running side by side. Machines also take over strenuous manual work, which leaves ground staff to supervise and to handle the exceptions."
       ],
@@ -5712,6 +5742,8 @@
         "caption": "Travelers pass without an officer checking each one, so staff can turn to oversight and exceptions."
       },
       "description": [
+        "It is fully proven, but commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Dependencies.",
         "A camera at the e-gate captures the traveler's face, and recognition software compares it with the photo in an electronic passport or an enrolled database. Some gates also check fingerprints or irises. The barrier stays locked until the match succeeds, then opens automatically.",
         "E-gates process travelers without an officer checking each one, so border staff can concentrate on exceptions and security oversight."
       ],
@@ -5858,6 +5890,8 @@
         "caption": "Identity stays tied to the person, and combining markers such as fingerprint, iris and face makes spoofing harder."
       },
       "description": [
+        "It works in real use, and it is the standard choice: 72.5% of 193 ICAO Member States.",
+        "No record yet: Dependencies.",
         "A sensor, such as a camera or fingerprint scanner, records a trait and converts it into a mathematical template. Matching software compares that template with one enrolled record to verify an identity, or searches many records to find a person. Combining several traits improves accuracy and makes spoofing harder.",
         "These systems tie identity to a person's body instead of a password or card, for tasks such as unlocking phones and checking travelers. Their limit is that fake traits, including masks and deepfakes, can deceive them."
       ],
@@ -6014,6 +6048,8 @@
         "caption": "It can then automate a response that takes the physical process into account, where a digital attack can cause physical harm."
       },
       "description": [
+        "It is fully proven, and early adopters use it: 13% of surveyed industrial organizations.",
+        "No record yet: Cost, Dependencies.",
         "The platform watches IT networks and operational technology, the systems that control physical processes, such as industrial control equipment. Machine learning models look for anomalies and attack patterns, and link events on one side with events on the other. The platform then coordinates a response across both, which it can automate.",
         "It catches attacks that pass from digital systems into machinery, and it weighs physical consequences that ordinary IT security does not. The built-in constraint is that a response acts on a running process, so the wrong action can itself compromise safety."
       ],
@@ -6110,6 +6146,8 @@
         "caption": "The hydrogen carries no fossil carbon, and ports can ship it as liquid hydrogen or ammonia."
       },
       "description": [
+        "A prototype works in real conditions, and commercial use is at an early stage.",
+        "No record yet: Fiction.",
         "An electrolyzer holds two electrodes, an anode and a cathode, separated by an electrolyte that carries charged particles between them. Electricity drives the reaction, so water comes apart into hydrogen and oxygen. The electrolyte can be an alkaline liquid, a solid plastic membrane or a ceramic that works at very high temperatures.",
         "The process supplies hydrogen without using fossil fuels, and ports can ship it as liquid hydrogen or as ammonia. One limit comes from the power source: renewable electricity fluctuates, and ramping an electrolyzer up and down can degrade its materials."
       ],
@@ -6199,13 +6237,15 @@
       ]
     },
     "tech:grid-interactive-efficient-buildings-80eb2130-2010-4f7e-bcbf-f684e7236939": {
-      "level": 7,
+      "level": 8,
       "explainer": "grid-interactive-efficient-buildings",
       "explainer_text": {
         "headline": "A control platform decides when a building uses, stores or cuts electricity, based on what the grid signals.",
         "caption": "Consumption shifts to off-peak hours, which helps flatten the demand curve."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "A control platform coordinates heating and cooling, batteries, vehicle chargers, water heaters and other flexible loads. It receives price signals or automated demand response requests from the utility. In response, it might cool rooms ahead of a peak, discharge stored energy or delay charging until power is plentiful.",
         "These buildings help flatten demand peaks and absorb variable solar and wind power, whereas an ordinary building draws electricity whenever its occupants and equipment call for it. Owners can also offer this flexibility to the grid as a paid service."
       ],
@@ -6249,6 +6289,16 @@
             "url": "https://www.osti.gov/biblio/5841593",
             "title": "An experiment in real time pricing for control of electric thermal storage systems"
           }
+        },
+        {
+          "level": 8,
+          "reached_on": "1996-09-16",
+          "event": "Gulf Power signed an agreement to buy a two-way Advanced Energy Management system from Scientific-Atlanta, which was to install it so that home heating, cooling and water heating respond automatically to time-of-use and critical prices.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/1372664/000119312507000742/dex101.htm",
+            "title": "Advanced Energy Management Agreement, dated September 16, 1996"
+          }
         }
       ],
       "forecasts": [
@@ -6282,6 +6332,8 @@
         "caption": "Plants can retire fossil fuel boilers and run on heat they used to throw away."
       },
       "description": [
+        "A full prototype has been shown to work, and use is still limited to pilots.",
+        "No record yet: Cost, Fiction, Dependencies.",
         "The heat pump draws warmth from a source such as a chiller, a kiln or wastewater. An electric compressor then raises it to a much higher temperature, either through a circulating refrigerant or by compressing the waste vapor itself. The resulting steam feeds the plant's existing steam network.",
         "These heat pumps supply process heat to industries such as food, paper, textiles and chemicals. A boiler makes all its heat by burning fuel, whereas the pump reuses heat that the plant would otherwise throw away."
       ],
@@ -6358,6 +6410,8 @@
         "caption": "The repair can be scheduled into planned downtime instead of arriving as an emergency."
       },
       "description": [
+        "It is fully proven, and it is in mainstream use.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "Sensors on a machine record signals such as vibration, sound, temperature and pressure, and oil analysis can add more. Models learn from past failures, then search the incoming readings for subtle changes that signal wear. Some also identify the kind of fault and create a work order in the maintenance management system.",
         "A forecast lets crews repair equipment during planned downtime. The usual alternatives are to wait for a breakdown, or to replace parts on a fixed calendar while they still have useful life."
       ],
@@ -6447,6 +6501,8 @@
     "tech:sustainable-aviation-fuel-c7258bd8-c8a7-4973-9122-a90b6d498155": {
       "level": 9,
       "description": [
+        "It is fully proven.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction.",
         "One route to sustainable aviation fuel, called HEFA, treats waste oils and fats with hydrogen. The power-to-liquid route instead combines hydrogen made with renewable power and captured carbon dioxide to form a synthetic fuel, often called e-SAF. Either product is mixed with fossil kerosene before use.",
         "The fuel cuts lifecycle emissions, counted from raw material to flight, without new engines. The route based on waste oils and fats is limited by how much of that waste exists."
       ]
@@ -6459,6 +6515,8 @@
         "caption": "The traveller no longer needs a different app and payment method for each leg of the journey."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "The platform connects through software interfaces to operators such as public transit, ride-hailing and bike or scooter services. It gathers their schedules and live availability, and a routing algorithm proposes journeys that combine them. The traveler books and pays through one account, and the platform divides the revenue among operators.",
         "One app replaces a separate ticket for each leg, to make shared and public transport easier to choose than a private car. A journey can only include operators that agree to share their data and sell through the platform."
       ],
@@ -6530,6 +6588,8 @@
     "tech:liquid-hydrogen-airport-refuelling-47f8533c-3d0f-4259-87d3-3f9b0e8a9071": {
       "level": 6,
       "description": [
+        "A full prototype has been shown to work.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "Liquid hydrogen refuelling moves fuel from storage tanks into an aircraft through pumps, hoses and couplings, sometimes by way of a mobile refueller. The fuel must stay at about minus 253 degrees Celsius. Crews pre-cool the aircraft tanks and control the flow during transfer.",
         "The system is meant to fuel hydrogen aircraft within a normal turnaround between flights, which calls for high flow rates. Its built-in limit is the cold: some hydrogen boils off during storage and transfer, so designers try to reuse that gas."
       ]
@@ -6537,9 +6597,43 @@
     "tech:electric-aircraft-taxiing-22a95e35-e3ea-44d7-8f2c-16491f933279": {
       "level": 9,
       "description": [
+        "It is fully proven.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "Electric taxiing takes two main forms. In one, a tractor without a towbar carries the aircraft's nose wheel while the pilot steers from the cockpit. In the other, electric motors in the aircraft's wheels drive it, powered by the auxiliary power unit in the tail.",
         "Both replace taxiing on the main engines, which burn fuel inefficiently at low power, and they reduce emissions and noise around the gates. Wheel motors have a built-in drawback: they add weight to the aircraft."
       ]
+    }
+  },
+  "compare_finding": {
+    "text": "Frankfurt, Paris CDG and Atlanta carry more people per flight than in 2011, on fewer flights.",
+    "line": "People per flight",
+    "since": 2011,
+    "share": false,
+    "maps": {
+      "netherlands-schiphol": {
+        "from": 118.264,
+        "to": 144.068
+      },
+      "germany-frankfurt": {
+        "from": 115.855,
+        "to": 137.288
+      },
+      "france-paris-cdg": {
+        "from": 120.275,
+        "to": 152.378
+      },
+      "singapore-changi": {
+        "from": 154.121,
+        "to": 187.132
+      },
+      "uae-dubai-airports": {
+        "from": 156.29,
+        "to": 209.323
+      },
+      "us-atlanta-atl": {
+        "from": 100,
+        "to": 132.006
+      }
     }
   }
 }
