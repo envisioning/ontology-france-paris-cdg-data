@@ -5117,12 +5117,12 @@
         },
         {
           "level": 8,
-          "reached_on": "2016-05",
-          "event": "Navya's Arma driverless shuttle was sold to and used by a customer: EDF replaced a diesel bus with an Arma at the Civaux nuclear plant, and the Arma was offered for sale.",
-          "confidence": "medium",
+          "reached_on": "2014-01-06",
+          "event": "Induct launched Navia, an electric driverless shuttle, in the United States and announced it as commercially available.",
+          "confidence": "high",
           "source": {
-            "url": "https://cleantechnica.com/2016/05/16/first-autonomous-electric-vehicle-hits-the-road/",
-            "title": "First Autonomous Electric Vehicle Hits The Road"
+            "url": "https://prnewswire.com/news-releases/induct-launches-navia-the-first-100-percent-electric-self-driving-shuttle-in-the-us-238980311.html",
+            "title": "Induct launches Navia, the first 100 percent electric self-driving shuttle in the US"
           }
         }
       ],
@@ -6505,6 +6505,78 @@
         "No record yet: Cost, Rules, Barriers, Adoption, Fiction.",
         "One route to sustainable aviation fuel, called HEFA, treats waste oils and fats with hydrogen. The power-to-liquid route instead combines hydrogen made with renewable power and captured carbon dioxide to form a synthetic fuel, often called e-SAF. Either product is mixed with fossil kerosene before use.",
         "The fuel cuts lifecycle emissions, counted from raw material to flight, without new engines. The route based on waste oils and fats is limited by how much of that waste exists."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1980",
+          "event": "Brazilian chemical engineer Expedito Parente patented his biodiesel and biokerosene inventions, applying plant-derived fuel to aviation.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.aviationpros.com/home/news/10384162/bio-jet-fuel-is-being-tested-biofuel-revolution-reaches-airline-industry",
+            "title": "Bio-jet fuel is being tested; Biofuel Revolution Reaches Airline Industry"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1983",
+          "event": "Biokerosene from Expedito Parente's work was tested on a flight of about 1,000 kilometres in a Brazilian-made aircraft.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.aviationpros.com/home/news/10384162/bio-jet-fuel-is-being-tested-biofuel-revolution-reaches-airline-industry",
+            "title": "Bio-jet fuel is being tested; Biofuel Revolution Reaches Airline Industry"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2008-12-08",
+          "event": "Ahead of Continental's trial flight, Flightglobal reported that laboratory and ground-based jet engine performance tests of the biofuel had been carried out.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.flightglobal.com/continental-fixes-date-for-biofuel-737-trial-flight/84282.article",
+            "title": "Continental fixes date for biofuel 737 trial flight"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2008-12-30",
+          "event": "Air New Zealand flew a Boeing 747-400 for two hours with one engine running on a 50-50 blend of jatropha-based fuel and standard jet fuel.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.flightglobal.com/air-new-zealand-touts-positive-results-in-biofuel-testing/86677.article",
+            "title": null
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2011-06-29",
+          "event": "KLM carried 171 paying-route passengers from Amsterdam to Paris on a Boeing 737-800 fuelled partly with biokerosene.",
+          "confidence": "high",
+          "source": {
+            "url": "https://flightglobal.com/klm-operates-first-scheduled-biofuel-flight-from-amsterdam/100972.article",
+            "title": null
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2011-07-01",
+          "event": "ASTM approved a revision of its D7566 jet fuel standard that allows up to 50% fuel made from hydroprocessed plant oils and animal fats (HEFA) in commercial jet fuel.",
+          "confidence": "high",
+          "source": {
+            "url": "https://eponline.com/articles/2011/07/05/aviation-fuels-can-now-include-bioderived-constituents.aspx",
+            "title": "Aviation Fuels Can Now Include Bioderived Constituents"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2025-10-22",
+          "event": "EASA's first ReFuelEU report showed that 25 fuel suppliers provided sustainable aviation fuel to 33 EU airports in 2024.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.easa.europa.eu/en/newsroom-and-events/press-releases/easa-publishes-report-sustainable-aviation-fuel-scale-progress",
+            "title": null
+          }
+        }
       ]
     },
     "tech:maas-aggregation-platforms-17260fe2-6f54-47cd-a640-353b2b50288c": {
@@ -6585,15 +6657,6 @@
         }
       ]
     },
-    "tech:liquid-hydrogen-airport-refuelling-47f8533c-3d0f-4259-87d3-3f9b0e8a9071": {
-      "level": 6,
-      "description": [
-        "A full prototype has been shown to work.",
-        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
-        "Liquid hydrogen refuelling moves fuel from storage tanks into an aircraft through pumps, hoses and couplings, sometimes by way of a mobile refueller. The fuel must stay at about minus 253 degrees Celsius. Crews pre-cool the aircraft tanks and control the flow during transfer.",
-        "The system is meant to fuel hydrogen aircraft within a normal turnaround between flights, which calls for high flow rates. Its built-in limit is the cold: some hydrogen boils off during storage and transfer, so designers try to reuse that gas."
-      ]
-    },
     "tech:electric-aircraft-taxiing-22a95e35-e3ea-44d7-8f2c-16491f933279": {
       "level": 9,
       "description": [
@@ -6601,6 +6664,79 @@
         "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "Electric taxiing takes two main forms. In one, a tractor without a towbar carries the aircraft's nose wheel while the pilot steers from the cockpit. In the other, electric motors in the aircraft's wheels drive it, powered by the auxiliary power unit in the tail.",
         "Both replace taxiing on the main engines, which burn fuel inefficiently at low power, and they reduce emissions and noise around the gates. Wheel motors have a built-in drawback: they add weight to the aircraft."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1944-09-25",
+          "event": "Otto Dever of Burbank filed a patent for an electric motor wheel for aircraft, which could also drive the plane after landing without its engines.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US2430163",
+            "title": "US2430163A - Motor wheel"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2005-06",
+          "event": "Boeing Phantom Works and Chorus Motors fitted an electric nose-wheel drive to an Air Canada 767 and tested it in ground manoeuvres.",
+          "confidence": "high",
+          "source": {
+            "url": "https://boeing.mediaroom.com/2005-08-01-Boeing-Demonstrates-New-Technology-for-Moving-Airplanes-on-the-Ground",
+            "title": "Boeing Demonstrates New Technology for Moving Airplanes on the Ground"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2011-06-30",
+          "event": "DLR, Airbus and Lufthansa Technik taxied DLR's A320 research aircraft in Hamburg using a fuel-cell-powered electric nose wheel.",
+          "confidence": "high",
+          "source": {
+            "url": "https://spacemart.com/dlr-airbus-a320-atra-taxis-using-fuel-cell-powered-nose-wheel-for-the-first-time-999/",
+            "title": "DLR Airbus A320 ATRA taxis using fuel cell powered nose wheel for the first time"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2014-10-22",
+          "event": "TaxiBot received certification for dispatch towing of Boeing 737 aircraft from European and Israeli aviation authorities.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.aviationpros.com/gse/press-release/12012487/tld-taxibot-receives-easa-certification-for-use-with-737-aircraft",
+            "title": "TaxiBot Receives EASA Certification For Use With 737 Aircraft"
+          }
+        }
+      ]
+    },
+    "tech:liquid-hydrogen-airport-refuelling-47f8533c-3d0f-4259-87d3-3f9b0e8a9071": {
+      "level": 6,
+      "description": [
+        "A full prototype has been shown to work.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
+        "Liquid hydrogen refuelling moves fuel from storage tanks into an aircraft through pumps, hoses and couplings, sometimes by way of a mobile refueller. The fuel must stay at about minus 253 degrees Celsius. Crews pre-cool the aircraft tanks and control the flow during transfer.",
+        "The system is meant to fuel hydrogen aircraft within a normal turnaround between flights, which calls for high flow rates. Its built-in limit is the cold: some hydrogen boils off during storage and transfer, so designers try to reuse that gas."
+      ],
+      "history": [
+        {
+          "level": 5,
+          "reached_on": "1956-12-23",
+          "event": "NACA Lewis towed a B-57 to a remote site and loaded 94 kilograms of liquid hydrogen into its wingtip tank for a flight test.",
+          "confidence": "high",
+          "source": {
+            "url": "https://archive.org/stream/nasa_techdoc_19790008828/19790008828_djvu.txt",
+            "title": "NACA research on hydrogen for high altitude aircraft"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1988-04",
+          "event": "The Soviet Tu-155 flew on liquid hydrogen, served by a ground refuelling complex built alongside the aircraft.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://giph.su/2912-2/",
+            "title": "Ту-155 — самолёт, который опередил свое время!"
+          }
+        }
       ]
     }
   },
